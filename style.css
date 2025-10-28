@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef3f7;
+}
+
+header {
+    text-align: center;
+    background: #004b8d;
+    color: white;
+    padding: 20px;
+}
+
+.profile {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #a1b4c5;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+nav a:hover, nav a.active {
+    background: #9ad1ff;
+    color: black;
+}
+
+.card {
+    width: 80%;
+    margin: 25px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #004b8d;
+    padding: 8px;
+    text-align: center;
+}
+
+h2, h3 {
+    color: #004b8d;
+}
